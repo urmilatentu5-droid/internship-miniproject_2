@@ -1,0 +1,161 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+}
+
+
+.container{
+  min-height:100vh;
+  background:
+  url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3")
+  center/cover no-repeat fixed;
+}
+
+
+.overlay{
+  min-height:100vh;
+  background:rgba(0,0,0,0.65);
+  padding:35px;
+  text-align:center;
+}
+
+
+h1{
+  color:white;
+  font-size:42px;
+}
+
+.subtitle{
+  color:#eee;
+  margin:15px;
+  font-size:18px;
+}
+
+
+.venue-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(270px,1fr));
+  gap:25px;
+}
+
+
+.venue-card{
+  background:rgba(255,255,255,.18);
+  backdrop-filter:blur(10px);
+  border-radius:20px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:.4s;
+}
+
+
+.venue-card:hover{
+  transform:
+  translateY(-10px);
+}
+
+
+.venue-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+
+
+.venue-card h3{
+  color:white;
+  margin:15px;
+}
+
+
+.venue-card p{
+  color:#eee;
+}
+
+
+.venue-card button{
+  margin:15px;
+  padding:10px 18px;
+  border:none;
+  border-radius:25px;
+  background:#ff4b2b;
+  color:white;
+}
+
+
+.popup{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.85);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+.popup-content{
+  width:520px;
+  max-height:90vh;
+  overflow:auto;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  animation:pop .4s;
+}
+
+
+@keyframes pop{
+  from{
+    transform:scale(.5);
+  }
+  to{
+    transform:scale(1);
+  }
+}
+
+
+.popup-img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+
+.close{
+  float:right;
+  font-size:32px;
+  cursor:pointer;
+}
+
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-top:15px;
+}
+
+
+input{
+  padding:12px;
+  border-radius:8px;
+}
+
+
+.book-btn{
+  background:
+  linear-gradient(45deg,#ff416c,#ff4b2b);
+  color:white;
+  border:none;
+  padding:14px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
